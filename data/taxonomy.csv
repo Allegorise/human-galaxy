@@ -1,0 +1,36 @@
+category_id,category_name,subcategory_id,subcategory_name
+C1,Accountability & Ownership,C1_consequences,Consequences
+C1,Accountability & Ownership,C1_liability,Liability
+C1,Accountability & Ownership,C1_ownership,Ownership
+C2,Judgment & Critical Thinking,C2_context,Context
+C2,Judgment & Critical Thinking,C2_decisions,Decisions
+C2,Judgment & Critical Thinking,C2_problem_framing,Problem Framing
+C2,Judgment & Critical Thinking,C2_reasoning,Reasoning
+C3,Emotional & Social Intelligence,C3_communication,Communication
+C3,Emotional & Social Intelligence,C3_empathy,Empathy
+C3,Emotional & Social Intelligence,C3_negotiation,Negotiation
+C3,Emotional & Social Intelligence,C3_trust,Trust
+C4,Creativity & Innovation,C4_innovation,Innovation
+C4,Creativity & Innovation,C4_originality,Originality
+C4,Creativity & Innovation,C4_taste,Taste
+C5,Experience & Expertise,C5_domain_knowledge,Domain Knowledge
+C5,Experience & Expertise,C5_experience,Experience
+C5,Experience & Expertise,C5_tacit_knowledge,Tacit Knowledge
+C6,Agency & Leadership,C6_autonomy,Autonomy
+C6,Agency & Leadership,C6_boundaries,Boundaries
+C6,Agency & Leadership,C6_leadership,Leadership
+C6,Agency & Leadership,C6_motivation,Motivation
+C7,AI Direction & Oversight,C7_guardrails,Guardrails
+C7,AI Direction & Oversight,C7_orchestration,Orchestration
+C7,AI Direction & Oversight,C7_prompting,Prompting
+C7,AI Direction & Oversight,C7_validation,Validation
+C8,Real-World Execution,C8_delivery,Delivery
+C8,Real-World Execution,C8_manual_work,Manual Work
+C8,Real-World Execution,C8_presence,Presence
+C9,Challenging the Premise,C9_ai_superiority,AI Superiority
+C9,Challenging the Premise,C9_economics,Economics
+C9,Challenging the Premise,C9_reframing,Reframing
+H,The Human Side,H_absurdity,Absurdity
+H,The Human Side,H_biology,Biology
+H,The Human Side,H_everyday_life,Everyday Life
+H,The Human Side,H_workplace_humor,Workplace Humor
